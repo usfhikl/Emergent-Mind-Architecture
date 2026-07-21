@@ -1,0 +1,6 @@
+# Optional. Install with: pip install -r requirements-quantum.txt
+# The project runs fully without these (falls back to the classical
+# NullQuantumBackend approximation -- see src/ema/quantum/null_backend.py).
+qiskit>=1.0
+qiskit-aer>=0.13
+pennylane>=0.35

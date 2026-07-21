@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Emergent Mind Architecture: A Minimal Hybrid Quantum-Classical Computational System for Emergent Autonomous Choice"
+type: software
+version: 0.1.0
+date-released: 2026-07-21
+license: MIT
+repository-code: "https://github.com/example-org/emergent-mind-architecture"
+authors:
+  - name: "Emergent Mind Architecture Contributors"
+keywords:
+  - hybrid quantum-classical computing
+  - cognitive architecture
+  - dynamical systems
+  - variational quantum circuits
+  - research prototype

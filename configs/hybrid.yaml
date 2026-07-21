@@ -1,0 +1,30 @@
+# Hybrid quantum-classical configuration.
+# Falls back to the classical NullQuantumBackend approximation if
+# neither qiskit nor pennylane is installed (see docs/quantum_layer.md).
+
+state_dim: 24
+repr_dim: 16
+seed: 42
+
+mode: hybrid
+
+leak: 0.35
+spectral_radius: 0.9
+input_scale: 1.0
+arousal_rate: 0.05
+hebbian_rate_state: 0.01
+
+memory_capacity: 500
+gamma_fast: 0.15
+gamma_slow: 0.02
+
+inhibition_strength: 0.6
+relaxation_steps: 12
+base_threshold: 0.15
+arousal_threshold_gain: 0.25
+hebbian_rate_decision: 0.01
+
+quantum_backend: auto
+n_qubits: 6
+quantum_coupling: 0.5
+allow_classical_fallback: true

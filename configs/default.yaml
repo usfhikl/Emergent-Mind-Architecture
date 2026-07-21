@@ -1,0 +1,29 @@
+# Default configuration for building a ClassicalCore or HybridCore via
+# ema.config.EMAConfig.from_yaml(...) / ema.config.build_core(...).
+
+state_dim: 24
+repr_dim: 16
+seed: 42
+
+mode: classical   # "classical" | "hybrid"
+
+leak: 0.35
+spectral_radius: 0.9
+input_scale: 1.0
+arousal_rate: 0.05
+hebbian_rate_state: 0.01
+
+memory_capacity: 500
+gamma_fast: 0.15
+gamma_slow: 0.02
+
+inhibition_strength: 0.6
+relaxation_steps: 12
+base_threshold: 0.15
+arousal_threshold_gain: 0.25
+hebbian_rate_decision: 0.01
+
+quantum_backend: auto   # "auto" | "qiskit" | "pennylane" | "null"
+n_qubits: 6
+quantum_coupling: 0.5
+allow_classical_fallback: true
